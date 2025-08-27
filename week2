@@ -1,0 +1,2 @@
+chal='i have a problem with python'
+print(chal.replace('python','pythons'))
